@@ -484,7 +484,7 @@ discrete_math_ai999x.solve('is_prime', n=1)
 
 ```python
 discrete_math_ai999x.solve('is_prime', n=999999999989)
-# -> is_prime = True, smallest_prime_factor = 1e+12   (SOLVED)
+# -> is_prime = True, smallest_prime_factor = 999999999989   (SOLVED)
 ```
 
 **Questions in words (documented forms), as executed:**
@@ -492,7 +492,7 @@ discrete_math_ai999x.solve('is_prime', n=999999999989)
 | question | outcome | result |
 |---|---|---|
 | Is 97 prime? | SOLVED | is_prime = True, smallest_prime_factor = 97 |
-| Is 1000003 a prime number? | SOLVED | is_prime = True, smallest_prime_factor = 1e+06 |
+| Is 1000003 a prime number? | SOLVED | is_prime = True, smallest_prime_factor = 1000003 |
 | Test whether 561 is prime. | SOLVED | is_prime = False, smallest_prime_factor = 3 |
 | Is 91 composite? | SOLVED | is_prime = False, smallest_prime_factor = 7 |
 | Is -7 prime? | INVALID_INPUT | n: must be at least 0, got -7. |
@@ -1661,7 +1661,7 @@ $$
 
 ```python
 discrete_math_ai999x.solve('pell_equation', d=61)
-# -> x = 1.76632e+09, y = 2.26154e+08   (SOLVED)
+# -> x = 1766319049, y = 226153980   (SOLVED)
 ```
 
 ```python
@@ -1683,7 +1683,7 @@ discrete_math_ai999x.solve('pell_equation', d=13)
 
 | question | outcome | result |
 |---|---|---|
-| Find the fundamental solution of x^2 - 61y^2 = 1. | SOLVED | x = 1.76632e+09, y = 2.26154e+08 |
+| Find the fundamental solution of x^2 - 61y^2 = 1. | SOLVED | x = 1766319049, y = 226153980 |
 | Solve Pell's equation for d = 7. | SOLVED | x = 8, y = 3 |
 | Find the fundamental solution of x^2 - 9y^2 = 1. | INVALID_INPUT | Pell's equation (fundamental solution): d must not be a perfect square (its square root is an integer). |
 
@@ -1948,7 +1948,7 @@ discrete_math_ai999x.solve('combinations', n=10, k=3)
 
 ```python
 discrete_math_ai999x.solve('combinations', n=52, k=5)
-# -> combinations = 2.59896e+06   (SOLVED)
+# -> combinations = 2598960   (SOLVED)
 ```
 
 ```python
@@ -1961,7 +1961,7 @@ discrete_math_ai999x.solve('combinations', n=0, k=0)
 | question | outcome | result |
 |---|---|---|
 | How many ways are there to choose 3 books from 10? | SOLVED | combinations = 120 |
-| Compute C(52, 5). | SOLVED | combinations = 2.59896e+06 |
+| Compute C(52, 5). | SOLVED | combinations = 2598960 |
 | What is 10 choose 3? | SOLVED | combinations = 120 |
 | Compute C(4, 7). | INVALID_INPUT | Combinations C(n, k): k must not exceed n. |
 
@@ -2058,7 +2058,7 @@ discrete_math_ai999x.solve('sequences_with_repetition', n=10, k=4)
 
 ```python
 discrete_math_ai999x.solve('sequences_with_repetition', n=26, k=5)
-# -> sequences = 1.18814e+07   (SOLVED)
+# -> sequences = 11881376   (SOLVED)
 ```
 
 ```python
@@ -2071,7 +2071,7 @@ discrete_math_ai999x.solve('sequences_with_repetition', n=2, k=10)
 | question | outcome | result |
 |---|---|---|
 | How many sequences of length 4 can be formed from 10 digits with repetition allowed? | SOLVED | sequences = 10000 |
-| How many 5-letter strings can be made from 26 letters with repetition? | SOLVED | sequences = 1.18814e+07 |
+| How many 5-letter strings can be made from 26 letters with repetition? | SOLVED | sequences = 11881376 |
 
 <a id="multisets"></a>
 
@@ -2473,7 +2473,7 @@ discrete_math_ai999x.solve('fibonacci', n=0)
 
 ```python
 discrete_math_ai999x.solve('fibonacci', n=100)
-# -> fibonacci = 3.54225e+20   (SOLVED)
+# -> fibonacci = 354224848179261915075   (SOLVED)
 ```
 
 **Questions in words (documented forms), as executed:**
@@ -2481,7 +2481,7 @@ discrete_math_ai999x.solve('fibonacci', n=100)
 | question | outcome | result |
 |---|---|---|
 | What is the 30th Fibonacci number? | SOLVED | fibonacci = 832040 |
-| Compute the Fibonacci number F(100). | SOLVED | fibonacci = 3.54225e+20 |
+| Compute the Fibonacci number F(100). | SOLVED | fibonacci = 354224848179261915075 |
 | Compute the Fibonacci number F(5000). | INVALID_INPUT | n: must be at most 1000, got 5000. |
 
 <a id="lucas"></a>
@@ -2623,7 +2623,7 @@ discrete_math_ai999x.solve('integer_partitions', n=10)
 
 ```python
 discrete_math_ai999x.solve('integer_partitions', n=100)
-# -> partitions = 1.90569e+08   (SOLVED)
+# -> partitions = 190569292   (SOLVED)
 ```
 
 ```python
@@ -2636,7 +2636,7 @@ discrete_math_ai999x.solve('integer_partitions', n=0)
 | question | outcome | result |
 |---|---|---|
 | How many partitions of 10 are there? | SOLVED | partitions = 42 |
-| Compute the number of integer partitions of 100. | SOLVED | partitions = 1.90569e+08 |
+| Compute the number of integer partitions of 100. | SOLVED | partitions = 190569292 |
 | How many ways are there to write 5 as a sum of positive integers? | SOLVED | partitions = 7 |
 
 <a id="partitions_k"></a>

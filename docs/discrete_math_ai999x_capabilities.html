@@ -125,9 +125,9 @@ result.show()
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;is_prime&#x27;, n=1)
 # -&gt; is_prime = False, smallest_prime_factor = none   (SOLVED)</code></pre>
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;is_prime&#x27;, n=999999999989)
-# -&gt; is_prime = True, smallest_prime_factor = 1e+12   (SOLVED)</code></pre>
+# -&gt; is_prime = True, smallest_prime_factor = 999999999989   (SOLVED)</code></pre>
 <p><strong>Questions in words (documented forms), as executed:</strong></p>
-<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>Is 97 prime?</td><td>SOLVED</td><td>is_prime = True, smallest_prime_factor = 97</td></tr><tr><td>Is 1000003 a prime number?</td><td>SOLVED</td><td>is_prime = True, smallest_prime_factor = 1e+06</td></tr><tr><td>Test whether 561 is prime.</td><td>SOLVED</td><td>is_prime = False, smallest_prime_factor = 3</td></tr><tr><td>Is 91 composite?</td><td>SOLVED</td><td>is_prime = False, smallest_prime_factor = 7</td></tr><tr><td>Is -7 prime?</td><td>INVALID_INPUT</td><td>n: must be at least 0, got -7.</td></tr></tbody></table>
+<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>Is 97 prime?</td><td>SOLVED</td><td>is_prime = True, smallest_prime_factor = 97</td></tr><tr><td>Is 1000003 a prime number?</td><td>SOLVED</td><td>is_prime = True, smallest_prime_factor = 1000003</td></tr><tr><td>Test whether 561 is prime.</td><td>SOLVED</td><td>is_prime = False, smallest_prime_factor = 3</td></tr><tr><td>Is 91 composite?</td><td>SOLVED</td><td>is_prime = False, smallest_prime_factor = 7</td></tr><tr><td>Is -7 prime?</td><td>INVALID_INPUT</td><td>n: must be at least 0, got -7.</td></tr></tbody></table>
 <h3 id="prime_factorization">Prime factorization, <code>prime_factorization</code></h3>
 <p>The prime factorization of n, its largest and smallest prime factors and the number of prime factors.</p>
 <div class="math">\[n = p_1^{e_1} p_2^{e_2} \cdots p_k^{e_k}\]</div>
@@ -505,7 +505,7 @@ result.show()
 <figure class="svgfig"><svg class="axp" viewBox="0 0 520 340" role="img" aria-labelledby="axp-discrete_math-c-72-0-t" aria-describedby="axp-discrete_math-c-72-0-d" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="12" width="520" height="340"><style>.axp-g{stroke:#8a879466;stroke-width:1}.axp-f{fill:none;stroke:#8a8794}.axp-t{fill:#85828f;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}.axp-l{fill:#7f7c8a;font-size:15px;font-weight:600}.axp-m{fill:#18a874;stroke:#8a8794;stroke-width:1}.axp-d{fill:#e0306f}.axp-mt{fill:#18a874;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;font-weight:600}</style><title id="axp-discrete_math-c-72-0-t">Pell&#x27;s equation (fundamental solution): fundamental solution x against a non-square positive integer (2..1000)</title><desc id="axp-discrete_math-c-72-0-d">x (fundamental solution x) against d (a non-square positive integer (2..1000)) from 1 to 122 on a logarithmic axis, logarithmic output axis. 28 points computed by discrete-math-ai999x; marked: the worked example, d = 61, x = 1.7663e+09.</desc><clipPath id="axp-discrete_math-c-72-0-k"><rect x="90" y="20" width="414" height="258"/></clipPath><line class="axp-g" x1="256.9" y1="20" x2="256.9" y2="278"/><text class="axp-t" x="256.9" y="298" text-anchor="middle">10</text><line class="axp-g" x1="463.9" y1="20" x2="463.9" y2="278"/><text class="axp-t" x="463.9" y="298" text-anchor="middle">100</text><line class="axp-g" x1="90" y1="267.7" x2="504" y2="267.7"/><text class="axp-t" x="82" y="272.7" text-anchor="end">1</text><line class="axp-g" x1="90" y1="218.0" x2="504" y2="218.0"/><text class="axp-t" x="82" y="223.0" text-anchor="end">100</text><line class="axp-g" x1="90" y1="168.2" x2="504" y2="168.2"/><text class="axp-t" x="82" y="173.2" text-anchor="end">10000</text><line class="axp-g" x1="90" y1="118.5" x2="504" y2="118.5"/><text class="axp-t" x="82" y="123.5" text-anchor="end">1.00e6</text><line class="axp-g" x1="90" y1="68.8" x2="504" y2="68.8"/><text class="axp-t" x="82" y="73.8" text-anchor="end">1.00e8</text><rect class="axp-f" x="90" y="20" width="414" height="258"/><g clip-path="url(#axp-discrete_math-c-72-0-k)"></g><circle class="axp-d" cx="112.2" cy="255.8" r="3"/><circle class="axp-d" cx="148.6" cy="260.2" r="3"/><circle class="axp-d" cx="194.6" cy="244.0" r="3"/><circle class="axp-d" cx="211.0" cy="250.3" r="3"/><circle class="axp-d" cx="224.8" cy="245.2" r="3"/><circle class="axp-d" cx="236.8" cy="255.8" r="3"/><circle class="axp-d" cx="256.9" cy="235.9" r="3"/><circle class="axp-d" cx="265.5" cy="242.8" r="3"/><circle class="axp-d" cx="273.3" cy="246.7" r="3"/><circle class="axp-d" cx="287.2" cy="238.5" r="3"/><circle class="axp-d" cx="309.7" cy="237.1" r="3"/><circle class="axp-d" cx="319.2" cy="244.0" r="3"/><circle class="axp-d" cx="331.8" cy="233.4" r="3"/><circle class="axp-d" cx="342.8" cy="225.2" r="3"/><circle class="axp-d" cx="352.6" cy="168.5" r="3"/><circle class="axp-d" cx="364.3" cy="233.8" r="3"/><circle class="axp-d" cx="374.5" cy="221.4" r="3"/><circle class="axp-d" cx="383.8" cy="185.4" r="3"/><circle class="axp-d" cx="396.1" cy="225.9" r="3"/><circle class="axp-d" cx="406.9" cy="147.8" r="3"/><circle class="axp-d" cx="416.5" cy="200.0" r="3"/><circle class="axp-d" cx="419.5" cy="37.8" r="3"/><circle class="axp-d" cx="427.9" cy="151.1" r="3"/><circle class="axp-d" cx="438.1" cy="232.5" r="3"/><circle class="axp-d" cx="449.3" cy="132.0" r="3"/><circle class="axp-d" cx="460.3" cy="225.7" r="3"/><circle class="axp-d" cx="470.9" cy="189.9" r="3"/><circle class="axp-d" cx="481.8" cy="208.4" r="3"/><circle class="axp-m" cx="419.5" cy="37.8" r="5"/><text class="axp-mt" x="409.5" y="57.8" text-anchor="end">1.7663e+09</text><text class="axp-l" x="297" y="328" text-anchor="middle">d (a non-square positive integer (2..1000)</text><text class="axp-l" transform="translate(18 149) rotate(-90)" text-anchor="middle">x), fundamental solution x</text></svg>
 <figcaption>x (fundamental solution x) against d (a non-square positive integer (2..1000)) from 1 to 122 on a logarithmic axis, logarithmic output axis. 28 points computed by discrete-math-ai999x; marked: the worked example, d = 61, x = 1.7663e+09.</figcaption></figure>
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;pell_equation&#x27;, d=61)
-# -&gt; x = 1.76632e+09, y = 2.26154e+08   (SOLVED)</code></pre>
+# -&gt; x = 1766319049, y = 226153980   (SOLVED)</code></pre>
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;pell_equation&#x27;, d=2)
 # -&gt; x = 3, y = 2   (SOLVED)</code></pre>
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;pell_equation&#x27;, d=7)
@@ -513,7 +513,7 @@ result.show()
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;pell_equation&#x27;, d=13)
 # -&gt; x = 649, y = 180   (SOLVED)</code></pre>
 <p><strong>Questions in words (documented forms), as executed:</strong></p>
-<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>Find the fundamental solution of x^2 - 61y^2 = 1.</td><td>SOLVED</td><td>x = 1.76632e+09, y = 2.26154e+08</td></tr><tr><td>Solve Pell&#x27;s equation for d = 7.</td><td>SOLVED</td><td>x = 8, y = 3</td></tr><tr><td>Find the fundamental solution of x^2 - 9y^2 = 1.</td><td>INVALID_INPUT</td><td>Pell&#x27;s equation (fundamental solution): d must not be a perfect square (its square root is an integer).</td></tr></tbody></table>
+<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>Find the fundamental solution of x^2 - 61y^2 = 1.</td><td>SOLVED</td><td>x = 1766319049, y = 226153980</td></tr><tr><td>Solve Pell&#x27;s equation for d = 7.</td><td>SOLVED</td><td>x = 8, y = 3</td></tr><tr><td>Find the fundamental solution of x^2 - 9y^2 = 1.</td><td>INVALID_INPUT</td><td>Pell&#x27;s equation (fundamental solution): d must not be a perfect square (its square root is an integer).</td></tr></tbody></table>
 <h3 id="two_squares">Sums of two squares, <code>two_squares</code></h3>
 <p>Every way to write $n = x^{2} + y^{2}$ with $0  \leq  x  \leq  y$, and r2(n), the number of ordered signed representations.</p>
 <div class="math">\[r_2(n) = 4\big(d_1(n) - d_3(n)\big)\]</div>
@@ -599,11 +599,11 @@ result.show()
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;combinations&#x27;, n=10, k=3)
 # -&gt; combinations = 120   (SOLVED)</code></pre>
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;combinations&#x27;, n=52, k=5)
-# -&gt; combinations = 2.59896e+06   (SOLVED)</code></pre>
+# -&gt; combinations = 2598960   (SOLVED)</code></pre>
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;combinations&#x27;, n=0, k=0)
 # -&gt; combinations = 1   (SOLVED)</code></pre>
 <p><strong>Questions in words (documented forms), as executed:</strong></p>
-<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>How many ways are there to choose 3 books from 10?</td><td>SOLVED</td><td>combinations = 120</td></tr><tr><td>Compute C(52, 5).</td><td>SOLVED</td><td>combinations = 2.59896e+06</td></tr><tr><td>What is 10 choose 3?</td><td>SOLVED</td><td>combinations = 120</td></tr><tr><td>Compute C(4, 7).</td><td>INVALID_INPUT</td><td>Combinations C(n, k): k must not exceed n.</td></tr></tbody></table>
+<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>How many ways are there to choose 3 books from 10?</td><td>SOLVED</td><td>combinations = 120</td></tr><tr><td>Compute C(52, 5).</td><td>SOLVED</td><td>combinations = 2598960</td></tr><tr><td>What is 10 choose 3?</td><td>SOLVED</td><td>combinations = 120</td></tr><tr><td>Compute C(4, 7).</td><td>INVALID_INPUT</td><td>Combinations C(n, k): k must not exceed n.</td></tr></tbody></table>
 <h3 id="permutations">Permutations P(n, k), <code>permutations</code></h3>
 <p>The number of ordered arrangements of k of n distinct items (exact integer); P(n, n) = n!.</p>
 <div class="math">\[P(n,k) = \frac{n!}{(n-k)!}\]</div>
@@ -635,11 +635,11 @@ result.show()
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;sequences_with_repetition&#x27;, n=10, k=4)
 # -&gt; sequences = 10000   (SOLVED)</code></pre>
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;sequences_with_repetition&#x27;, n=26, k=5)
-# -&gt; sequences = 1.18814e+07   (SOLVED)</code></pre>
+# -&gt; sequences = 11881376   (SOLVED)</code></pre>
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;sequences_with_repetition&#x27;, n=2, k=10)
 # -&gt; sequences = 1024   (SOLVED)</code></pre>
 <p><strong>Questions in words (documented forms), as executed:</strong></p>
-<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>How many sequences of length 4 can be formed from 10 digits with repetition allowed?</td><td>SOLVED</td><td>sequences = 10000</td></tr><tr><td>How many 5-letter strings can be made from 26 letters with repetition?</td><td>SOLVED</td><td>sequences = 1.18814e+07</td></tr></tbody></table>
+<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>How many sequences of length 4 can be formed from 10 digits with repetition allowed?</td><td>SOLVED</td><td>sequences = 10000</td></tr><tr><td>How many 5-letter strings can be made from 26 letters with repetition?</td><td>SOLVED</td><td>sequences = 11881376</td></tr></tbody></table>
 <h3 id="multisets">Combinations with repetition (multisets), <code>multisets</code></h3>
 <p>The number of ways to choose k items from n types when types may repeat and order does not matter.</p>
 <div class="math">\[\left(\!\binom{n}{k}\!\right) = \binom{n+k-1}{k}\]</div>
@@ -771,9 +771,9 @@ result.show()
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;fibonacci&#x27;, n=0)
 # -&gt; fibonacci = 0   (SOLVED)</code></pre>
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;fibonacci&#x27;, n=100)
-# -&gt; fibonacci = 3.54225e+20   (SOLVED)</code></pre>
+# -&gt; fibonacci = 354224848179261915075   (SOLVED)</code></pre>
 <p><strong>Questions in words (documented forms), as executed:</strong></p>
-<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>What is the 30th Fibonacci number?</td><td>SOLVED</td><td>fibonacci = 832040</td></tr><tr><td>Compute the Fibonacci number F(100).</td><td>SOLVED</td><td>fibonacci = 3.54225e+20</td></tr><tr><td>Compute the Fibonacci number F(5000).</td><td>INVALID_INPUT</td><td>n: must be at most 1000, got 5000.</td></tr></tbody></table>
+<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>What is the 30th Fibonacci number?</td><td>SOLVED</td><td>fibonacci = 832040</td></tr><tr><td>Compute the Fibonacci number F(100).</td><td>SOLVED</td><td>fibonacci = 354224848179261915075</td></tr><tr><td>Compute the Fibonacci number F(5000).</td><td>INVALID_INPUT</td><td>n: must be at most 1000, got 5000.</td></tr></tbody></table>
 <h3 id="lucas">Lucas numbers, <code>lucas</code></h3>
 <p>L_n with $L_0 = 2$, $L_1 = 1$, $L_n = L_$(n-1) + L_(n-2) (exact integer).</p>
 <div class="math">\[L_n = L_{n-1} + L_{n-2},\ L_0 = 2,\ L_1 = 1\]</div>
@@ -821,11 +821,11 @@ result.show()
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;integer_partitions&#x27;, n=10)
 # -&gt; partitions = 42   (SOLVED)</code></pre>
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;integer_partitions&#x27;, n=100)
-# -&gt; partitions = 1.90569e+08   (SOLVED)</code></pre>
+# -&gt; partitions = 190569292   (SOLVED)</code></pre>
 <pre><code class="python">discrete_math_ai999x.solve(&#x27;integer_partitions&#x27;, n=0)
 # -&gt; partitions = 1   (SOLVED)</code></pre>
 <p><strong>Questions in words (documented forms), as executed:</strong></p>
-<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>How many partitions of 10 are there?</td><td>SOLVED</td><td>partitions = 42</td></tr><tr><td>Compute the number of integer partitions of 100.</td><td>SOLVED</td><td>partitions = 1.90569e+08</td></tr><tr><td>How many ways are there to write 5 as a sum of positive integers?</td><td>SOLVED</td><td>partitions = 7</td></tr></tbody></table>
+<table><thead><tr><th>question</th><th>outcome</th><th>result</th></tr></thead><tbody><tr><td>How many partitions of 10 are there?</td><td>SOLVED</td><td>partitions = 42</td></tr><tr><td>Compute the number of integer partitions of 100.</td><td>SOLVED</td><td>partitions = 190569292</td></tr><tr><td>How many ways are there to write 5 as a sum of positive integers?</td><td>SOLVED</td><td>partitions = 7</td></tr></tbody></table>
 <h3 id="partitions_k">Partitions into exactly k parts, <code>partitions_k</code></h3>
 <p>p(n, k): the number of ways to write n as a sum of exactly k positive integers, order ignored.</p>
 <div class="math">\[p(n,k) = p(n-1,k-1) + p(n-k,k)\]</div>
